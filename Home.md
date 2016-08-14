@@ -8,3 +8,4 @@ http://docs.aws.amazon.com/AWSECommerceService/latest/DG/APPNDX_SortValuesArticl
 http://docs.aws.amazon.com/AWSECommerceService/latest/DG/ItemSearch.html  
 http://webservices.amazon.com/scratchpad/index.html  
 
+https://www.goodreads.com/api/keys
